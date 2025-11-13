@@ -1,0 +1,26 @@
+{
+  "type": "Compass Connections",
+  "version": {
+    "$numberInt": "1"
+  },
+  "connections": [
+    {
+      "id": "dfb41f25-c59b-4fbc-a598-704a2f6c3123",
+      "lastUsed": {
+        "$date": {
+          "$numberLong": "1762946598840"
+        }
+      },
+      "favorite": {
+        "name": "ST10468539_INSY6112_Exam"
+      },
+      "savedConnectionType": "recent",
+      "connectionOptions": {
+        "connectionString": "mongodb://localhost:27017/",
+        "oidc": {
+          "serializedState": "eyJvaWRjUGx1Z2luU3RhdGVWZXJzaW9uIjoxLCJzdGF0ZSI6W119"
+        }
+      }
+    }
+  ]
+}
